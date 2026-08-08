@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Summary</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Generated Summary</h1>
+
+<h2>Original Text</h2>
+
+<p>{{ original }}</p>
+
+<hr>
+
+<h2>Summary</h2>
+
+<p>{{ summary }}</p>
+
+<br>
+
+<a href="/">Generate Another Summary</a>
+
+</div>
+
+</body>
+
+</html>

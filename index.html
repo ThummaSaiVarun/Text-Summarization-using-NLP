@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Text Summarization using NLP</title>
+
+    <link rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Text Summarization using NLP</h1>
+
+<form action="/summary" method="POST">
+
+<textarea
+name="text"
+rows="15"
+placeholder="Paste your article here..."
+required></textarea>
+
+<br>
+
+<button type="submit">
+Generate Summary
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
