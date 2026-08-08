@@ -59,15 +59,8 @@ cd Text-Summarization-Using-NLP
 
 ---
 
-### 2️⃣ Install Dependencies
 
-```
-pip install -r requirements.txt
-```
-
----
-
-### 3️⃣ Download NLTK Resources
+### 2️⃣ Download NLTK Resources
 
 Run Python and execute:
 
@@ -80,7 +73,7 @@ nltk.download('stopwords')
 
 ---
 
-### 4️⃣ Create Project Folders
+### 3️⃣ Create Project Folders
 
 Make sure your project has the following folders:
 
@@ -103,7 +96,7 @@ inside it.
 
 ---
 
-### 5️⃣ Run the Application
+### 4️⃣ Run the Application
 
 ```
 python app.py
@@ -111,7 +104,7 @@ python app.py
 
 ---
 
-### 6️⃣ Open in Browser
+### 5️⃣ Open in Browser
 
 ```
 http://127.0.0.1:5000
